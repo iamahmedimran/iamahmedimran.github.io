@@ -1,0 +1,12 @@
+/* Responsive refinements shared by all pages. */
+img,canvas{max-width:100%}
+.hero>div,.grid2>*,.publication>*,.section-head>*{min-width:0}
+.card,.timeline,.publication,.contactlinks,footer{overflow-wrap:anywhere}
+.menu:focus-visible,a:focus-visible,button:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+@media(max-width:1000px){
+ .nav{min-height:64px}.menu{display:block;min-width:44px;min-height:44px;font-size:20px}.links{display:none;position:absolute;top:100%;left:0;right:0;background:#111;padding:12px 5%;flex-direction:column;gap:0;max-height:75vh;overflow:auto}.links.open{display:flex}.links a{display:block;padding:12px 0;min-height:44px;border-bottom:1px solid var(--line)}
+ .hero{grid-template-columns:1fr;min-height:auto;padding:48px 0 60px;gap:28px}.hero h1{font-size:clamp(48px,10vw,92px)}.portrait{height:clamp(320px,65vw,490px);width:min(90%,440px);margin:10px auto 20px}.section-head{display:block}.grid2{grid-template-columns:1fr}section{padding:64px 0}section[id],header[id]{scroll-margin-top:76px}
+}
+@media(max-width:600px){
+ .wrap{width:92%}.hero{padding:36px 0 44px;gap:22px}.hero h1{font-size:clamp(38px,10.8vw,62px);margin:18px 0}.lead{font-size:16px}.eyebrow{letter-spacing:.17em}.cta{margin-top:24px;gap:10px}.btn{padding:12px 15px;min-height:44px;display:inline-flex;align-items:center;justify-content:center;text-align:center}.portrait{height:clamp(280px,95vw,410px)}.portrait:after{inset:10px -8px -10px 8px}.stamp{left:0;bottom:15px;padding:10px 12px;font-size:16px}.stats{padding:12px 0}.stat{padding:12px 8px}.stat strong{font-size:30px}.stat small{letter-spacing:.07em}.section-head{margin-bottom:24px}.section-head h2{font-size:clamp(32px,9vw,45px)}section{padding:48px 0}.card{padding:20px}.card h3,.timeline h3{font-size:23px}.card ul,.review-list{padding-left:20px}.timeline{padding-left:20px}.timeline article:before{left:-26px}.publication{grid-template-columns:minmax(0,1fr);gap:8px;padding:18px 0}.publication a{grid-column:1;white-space:normal;min-height:44px;display:inline-flex;align-items:center}.publication .year{font-size:21px}.filter{min-height:44px}.search{font-size:16px;padding:13px}.contactlinks{gap:12px}.contactlinks a{min-height:44px;display:inline-flex;align-items:center}.page-intro{padding:36px 0 20px}.page-intro h1{font-size:clamp(34px,10vw,54px)}.detail-section{padding:15px 0 45px}footer{display:block}.network-canvas{opacity:.75}
+}
